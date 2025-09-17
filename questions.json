@@ -1,0 +1,178 @@
+{
+  "heading": "Different Text Structures",
+  "topics": [
+    {
+      "heading": "Different Text Structures",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What two ideas are contrasted in the passage? <br><p style='font-size:2rem;font-weight:600'>Ancient stone bridges were constructed with patient craftsmanship, often lasting centuries, while modern steel bridges can be erected in a fraction of the time but require constant maintenance. Both serve the same essential purpose of connecting communities, yet their durability, design philosophy, and relationship to the landscape show strikingly different approaches shaped by the values and resources of their respective eras.</p>"],
+    "options": [
+      { "text": "Durability and design philosophy" },
+      { "text": "Ancient stone bridges and modern steel bridges" },
+      { "text": "Communities and landscapes" },
+      { "text": "Time and resources" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["What is the primary cause presented in the passage? <br><p style='font-size:2rem;font-weight:600'>When governments removed subsidies for fuel, transport costs soared overnight. As a result, small businesses struggled to deliver goods at affordable prices, and families reduced travel to save money. The sudden decrease in mobility weakened local economies, leaving once-thriving markets nearly deserted. This chain reaction revealed how a single financial policy could ripple outward, creating effects far beyond the original intention of saving national funds.</p>"],
+    "options": [
+      { "text": "Families reducing travel to save money" },
+      { "text": "Local markets are becoming deserted" },
+      { "text": "Removal of government fuel subsidies" },
+      { "text": "Small businesses struggling with delivery costs" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["What solution is offered in the passage? <br><p style='font-size:2rem;font-weight:600'>Fishermen noticed a sharp decline in the number of fish near the coast, a problem traced to industrial waste polluting the waters. Communities faced shortages of food and income, growing more desperate each season. Environmental groups proposed a solution: stricter waste regulations and designated marine reserves. Over time, fish stocks began to recover, offering renewed hope for coastal livelihoods.</p>"],
+    "options": [
+      { "text": "Communities facing food and income shortages" },
+      { "text": "Industrial waste polluting the waters" },
+      { "text": "Stricter waste regulations and marine reserves" },
+      { "text": "Sharp decline in the number of fish" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["What two mediums are being compared in the passage? <br><p style='font-size:2rem;font-weight:600'>While novels allow readers to imagine characters and settings through descriptive language, films present a visual and auditory experience that requires less personal interpretation. Both forms of storytelling can explore deep themes, but the reader of a novel constructs much of the world internally, whereas the film viewer receives a crafted vision directly from the director and cinematographer.</p>"],
+    "options": [
+      { "text": "Novels and descriptive language" },
+      { "text": "Readers and viewers" },
+      { "text": "Directors and cinematographers" },
+      { "text": "Novels and films" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": ["What is the main effect described in the passage? <br><p style='font-size:2rem;font-weight:600'>A once-vibrant coral reef began to fade when ocean temperatures rose slightly above normal. The delicate organisms expelled the algae that gave them colour, leaving the reef ghostly white. As the bleaching spread, fish and other marine species abandoned the area, disrupting the food chain. Local fishermen who once relied on the reef’s abundance now found their nets empty, illustrating the devastating ripple effects of climate change.</p>"],
+    "options": [
+      { "text": "Coral reef bleaching and marine life abandoning the area" },
+      { "text": "Local fishermen finding their nets empty" },
+      { "text": "Ocean temperatures rising above normal" },
+      { "text": "Algae expelled from coral organisms" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["Is the underlined noun concrete or abstract? <br><p style='font-size:2rem;font-weight:600'>The scientist’s <u>determination</u> led to the discovery of a rare mineral deep inside the mountain.</p>"],
+    "options": [
+      { "text": "Concrete noun" },
+      { "text": "Abstract noun" },
+      { "text": "Both concrete and abstract" },
+      { "text": "Neither" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which word in the sentence is an abstract noun? <br><p style='font-size:2rem;font-weight:600'>Her loyalty to the team never wavered, even when the stadium lights failed, and the match was cancelled.</p>"],
+    "options": [
+      { "text": "Stadium" },
+      { "text": "Lights" },
+      { "text": "Loyalty" },
+      { "text": "Match" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which of the following lists contains only concrete nouns?"],
+    "options": [
+      { "text": "Stone, river, cathedral, lantern" },
+      { "text": "Truth, anger, friendship, beauty" },
+      { "text": "Memory, honesty, fear, justice" },
+      { "text": "Liberty, kindness, hope, belief" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["What type of noun is the underlined word? <br><p style='font-size:2rem;font-weight:600'>After years of failure, his sudden <u>triumph</u> was celebrated with fireworks across the city.</p>"],
+    "options": [
+      { "text": "Concrete noun" },
+      { "text": "Proper noun" },
+      { "text": "Collective noun" },
+      { "text": "Abstract noun" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": ["Which pair correctly identifies one abstract noun and one concrete noun? <br><p style='font-size:2rem;font-weight:600'>The poet admired the silence of the forest, broken only by the rustling of leaves.</p>"],
+    "options": [
+      { "text": "Silence – Abstract, Leaves – Concrete" },
+      { "text": "Silence – Concrete, Leaves – Abstract" },
+      { "text": "Silence – Abstract, Leaves – Abstract" },
+      { "text": "Silence – Concrete, Leaves – Concrete" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["Fill in the Blank: <br><p style='font-size:2rem;font-weight:600'>The director’s attention to detail gave the historical drama a sense of ________, making the scenes appear convincingly real.</p>"],
+    "options": [
+      { "text": "Facile" },
+      { "text": "Contrivance" },
+      { "text": "Verisimilitude" },
+      { "text": "Palimpsestic" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["What is the meaning of the word <i>facile</i>?"],
+    "options": [
+      { "text": "Superficially easy or simplistic" },
+      { "text": "Deeply spiritual and priestly" },
+      { "text": "Containing multiple layers of meaning" },
+      { "text": "Artificially constructed or devised" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["Use the correct word to fill in the blank: <br><p style='font-size:2rem;font-weight:600'>The manuscript revealed a ________ history, where earlier writings had been partially erased but still faintly visible beneath the newer text.</p>"],
+    "options": [
+      { "text": "Hierophantic" },
+      { "text": "Verisimilitude" },
+      { "text": "Palimpsestic" },
+      { "text": "Facile" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["Choose the correct option to complete the sentence: <br><p style='font-size:2rem;font-weight:600'>The elaborate stage machine that lowered the actors from the ceiling was an ingenious ________, admired for its clever design but criticised as distracting.</p>"],
+    "options": [
+      { "text": "Verisimilitude" },
+      { "text": "Facile" },
+      { "text": "Palimpsestic" },
+      { "text": "Contrivance" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": ["What might the word <i>hierophantic</i> mean?"],
+    "options": [
+      { "text": "Superficially simple and shallow" },
+      { "text": "Having priestly or sacred qualities, revealing hidden truths" },
+      { "text": "Easy to imitate with realistic detail" },
+      { "text": "Overly complex and mechanical in design" }
+    ],
+    "answer": 1
+  }
+]
+
+
+
+    }
+  ]
+}
